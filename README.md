@@ -1,6 +1,19 @@
 <p align="center"><a href="https://github.com/lyswhut/lx-music-mobile"><img width="200" src="https://github.com/lyswhut/lx-music-mobile/blob/master/doc/images/icon.png" alt="lx-music logo"></a></p>
 
-<h1 align="center">LX Music 移动版</h1>
+<h1 align="center">LX Music NEXT 移动版</h1>
+
+## 版权声明 & 使用须知
+本项目仅为音频播放工具，**源代码及发布包内不内置、不附带任何音频音源文件**。
+所有音频资源均需要由使用者自行准备、自行导入。
+～应用内置音源～
+使用者保证：
+1. 仅导入自身拥有合法版权、获得授权、属于公有领域、可合法使用的音频文件；
+2. 不得导入、传播未经著作权人许可的盗版音频、受版权保护的音乐作品；
+3. 因使用者导入的音源文件引发的版权纠纷、侵权责任，全部由使用者自行承担，本项目作者不承担任何连带责任。
+
+本项目仅提供技术播放能力，不提供、不分享任何音频资源，不支持资源下载、分发盗版音源。
+如你不接受本须知，请不要使用本项目。
+
 
 <p align="center">
   <a href="https://github.com/lyswhut/lx-music-mobile/releases"><img src="https://img.shields.io/github/release/lyswhut/lx-music-mobile" alt="Release version"></a>
